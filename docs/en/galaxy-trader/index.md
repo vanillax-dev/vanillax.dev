@@ -49,4 +49,4 @@ If you're new to Galaxy Trader, start here:
 - [Frequently Asked Questions](faq.md) — Frequently asked questions
 - [Troubleshooting](help/troubleshooting.md) — Common problems and solutions
 - [Support](support.md) — Where to get help
-- Privacy Policy — Data protection and GDPR information
+- [Privacy Policy](../privacy.md) — Data protection and GDPR information

@@ -22,6 +22,6 @@ exported: 2026-10-15
 ## More resources
 
 - [Support](../support.md) — Where to get help from the project
-- Privacy Policy
+- [Privacy Policy](../../privacy.md)
 - [Management](../management/index.md) — Global Settings and fleet tools
 - [Getting Started](../getting-started/index.md) — Install → quick start → ship orders

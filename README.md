@@ -34,3 +34,6 @@ Joomla site.
 
 The documentation content is licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [LICENSE](LICENSE).
+
+The site bundles [Mermaid](https://mermaid.js.org/) 11.17.2 (MIT License,
+`docs/assets/javascripts/mermaid-LICENSE.txt`) so diagrams load without a CDN.

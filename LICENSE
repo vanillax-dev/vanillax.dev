@@ -1,5 +1,7 @@
 Documentation content in this repository (everything under docs/) is licensed under the
-Creative Commons Attribution 4.0 International License (CC BY 4.0), reproduced below.
+Creative Commons Attribution 4.0 International License (CC BY 4.0), reproduced below,
+except docs/assets/javascripts/mermaid-*.min.js (Mermaid, MIT License, see
+docs/assets/javascripts/mermaid-LICENSE.txt).
 
 Copyright (c) the Vanilla X contributors.
 Original Galaxy Trader documentation by GoAhead (Critical_Orbit).

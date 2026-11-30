@@ -22,6 +22,6 @@ exported: 2026-10-15
 ## Weitere Hinweise
 
 - [Unterstützung](../support.md) — Wo Sie Hilfe zum Projekt finden
-- Datenschutzerklärung
+- [Datenschutzerklärung](../../privacy.md)
 - [Verwaltung](../management/index.md) — Globale Einstellungen und Flottenwerkzeuge
 - [Der Anfang](../getting-started/index.md) — Installation → Schnellstart → Befehle
