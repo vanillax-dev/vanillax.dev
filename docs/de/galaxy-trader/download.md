@@ -27,4 +27,4 @@ Zum Prüfen des Downloads vergleichen Sie die SHA-256-Prüfsumme der ZIP-Datei m
 
 Alle Versionen: [GitHub-Releases](https://github.com/vanillax-dev/galaxy-trader/releases)
 
-Beta-Versionen werden auf dem [Discord-Server](https://discord.gg/5qgMtrg7b6) angekündigt.
+Beta-Versionen werden auf dem [Discord-Server](https://discord.gg/xQAZjBNrJg) angekündigt.

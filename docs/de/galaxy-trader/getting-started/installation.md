@@ -9,16 +9,16 @@ exported: 2026-10-15
 
 ## Voraussetzungen
 
-- X4: Foundations Version 6.0 oder höher (7.0+ empfohlen)
-- SirNukes Mod Support APIs (als Abhängigkeit installiert)
+- X4: Foundations Version 9.00 oder höher
+- Optional: SirNukes Mod Support APIs
+- Optional: kuertee UI Extensions and HUD
 - Optional: Boron-, Split- und Terran-DLCs für erweiterte Warenauswahl
 
 ## Herunterladen und installieren
 
 1. Laden Sie die neueste Version über die Seite [Download](../download.md) herunter (GitHub-Releases)
 2. Entpacken Sie die ZIP-Datei in Ihren X4-Extensions-Ordner (im X4-Installationsverzeichnis), sodass `extensions/galaxy_trader/content.xml` entsteht
-3. Laden und installieren Sie Abhängigkeiten, falls noch nicht vorhanden
-4. Starten Sie X4
+3. Starten Sie X4
 
 ## Installation prüfen
 
@@ -34,4 +34,4 @@ Siehe den [Schnellstart-Guide](quick-start-guide.md) für eine detaillierte Anle
 
 ## Fehlerbehebung Installation
 
-**Befehl erscheint nicht im Menü:** - Prüfen Sie, ob Abhängigkeiten installiert und aktiviert sind - Stellen Sie sicher, dass X4 vollständig aktualisiert ist - Neustarten Sie das Spiel vollständig (nicht nur Spielstand neu laden)
+**Befehl erscheint nicht im Menü:** - Prüfen Sie, ob die Erweiterung aktiviert ist - Stellen Sie sicher, dass X4 vollständig aktualisiert ist - Neustarten Sie das Spiel vollständig (nicht nur Spielstand neu laden)

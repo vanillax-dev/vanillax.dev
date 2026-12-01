@@ -40,6 +40,6 @@ described in the
 ## Contact
 
 Questions about this site or this policy: ask on the
-[Vanilla X Discord](https://discord.gg/5qgMtrg7b6).
+[Vanilla X Discord](https://discord.gg/xQAZjBNrJg).
 
 *Last updated: 2026-12-01*

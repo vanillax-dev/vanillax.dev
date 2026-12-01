@@ -27,4 +27,4 @@ To check the download, compare the zip's SHA-256 with the `.sha256` file (on Win
 
 All versions: [GitHub releases](https://github.com/vanillax-dev/galaxy-trader/releases)
 
-Beta builds are announced on the [Discord server](https://discord.gg/5qgMtrg7b6).
+Beta builds are announced on the [Discord server](https://discord.gg/xQAZjBNrJg).

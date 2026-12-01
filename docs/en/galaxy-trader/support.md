@@ -28,7 +28,7 @@ If you'd like to suggest a new feature: - Describe what it should do and why it 
 
 ## Community
 
-- **[Discord](https://discord.gg/5qgMtrg7b6)** — Community chat and support (Vanilla X Discord)
+- **[Discord](https://discord.gg/xQAZjBNrJg)** — Community chat and support (Vanilla X Discord)
 - **[GitHub Releases](https://github.com/vanillax-dev/galaxy-trader/releases)** — Downloads and changelogs (see [Download](download.md))
 - **Egosoft Forums** — X4 modding community
 
@@ -36,7 +36,7 @@ If you'd like to suggest a new feature: - Describe what it should do and why it 
 
 - Works with all official X4 DLCs
 - Compatible with most popular X4 mods
-- Requires SirNukes Mod Support APIs
+- Requires X4: Foundations 9.00 or later; SirNukes Mod Support APIs are optional
 - Save-compatible across mod version updates
 
 ## Contributing
