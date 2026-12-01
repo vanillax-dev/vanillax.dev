@@ -51,3 +51,5 @@ Für eine neue Funktion: - Beschreiben Sie, was sie tun soll und warum sie nütz
 - Das X4: Foundations Entwicklerteam bei Egosoft
 - SirNukes für die Mod Support APIs
 - Der X4-Modding-Community für Feedback und Inspiration
+
+Teile von Galaxy Trader werden mit KI-Unterstützung entwickelt.

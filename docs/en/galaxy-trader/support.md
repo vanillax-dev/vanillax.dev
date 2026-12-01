@@ -51,3 +51,5 @@ If you'd like to suggest a new feature: - Describe what it should do and why it 
 - The X4: Foundations development team at Egosoft
 - SirNukes for the Mod Support APIs
 - The X4 modding community for feedback and inspiration
+
+Parts of Galaxy Trader are developed with AI assistance.
