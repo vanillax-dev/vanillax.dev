@@ -28,8 +28,8 @@ Für eine neue Funktion: - Beschreiben Sie, was sie tun soll und warum sie nütz
 
 ## Community
 
-- **[Discord](https://discord.gg/5qgMtrg7b6)** — Community-Chat und Unterstützung (Critical_Orbits Rabbithole)
-- **Nexus Mods** — Offizielle Mod-Seite, Downloads, Diskussionen und Support
+- **[Discord](https://discord.gg/5qgMtrg7b6)** — Community-Chat und Unterstützung (Vanilla-X-Discord)
+- **[GitHub-Releases](https://github.com/vanillax-dev/galaxy-trader/releases)** — Downloads und Änderungsprotokolle (siehe [Download](download.md))
 - **Egosoft Foren** — X4-Modding-Community
 
 ## Kompatibilität

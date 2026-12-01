@@ -13,18 +13,10 @@ exported: 2026-10-15
 - SirNukes Mod Support APIs (installed as a dependency)
 - Optional: Boron, Split, and Terran DLCs for expanded ware selection
 
-## Method 1: Mod Manager (Recommended)
+## Download and Install
 
-1. Open your mod manager (Vortex, or similar)
-2. Search for "Galaxy Trader"
-3. Install — dependencies must also be installed
-4. Enable the mod in your load order
-5. Launch X4
-
-## Method 2: Manual Installation
-
-1. Download Galaxy Trader from the official source [Nexusmods](https://www.nexusmods.com/x4foundations/mods/1857)
-2. Extract the archive to your X4 extensions folder (typically in your X4 install directory under extensions)
+1. Download the latest release from the [Download](../download.md) page (GitHub Releases)
+2. Extract the zip into your X4 extensions folder (in your X4 install directory), so that you get `extensions/galaxy_trader/content.xml`
 3. Download and install dependencies if not already present
 4. Launch X4
 
