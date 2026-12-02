@@ -10,8 +10,8 @@ exported: 2026-10-15
 ## Voraussetzungen
 
 - X4: Foundations Version 9.00 oder höher
-- Optional: SirNukes Mod Support APIs
-- Empfohlen: kuertee UI Extensions and HUD. Benötigt für die Rechtsklick-Menüs von GT (Diagnose, Trading Academy, Promote, Rename und weitere) und den GalaxyTrader-Flottenbildschirm. Der Handel von GT funktioniert auch ohne.
+- Erforderlich: SirNukes Mod Support APIs. Stellt das Global-Settings-Menü von GT und seine Rechtsklick-Menüs bereit.
+- Empfohlen: kuertee UI Extensions and HUD. Benötigt für die Fenster hinter den Rechtsklick-Menüs von GT (Diagnose, Trading Academy, Promote, Rename und weitere), den GalaxyTrader-Flottenbildschirm, den MK3-Fraktionsfilter und den Pilotentausch-Plan. Der Handel von GT funktioniert auch ohne.
 - Optional: Boron-, Split- und Terran-DLCs für erweiterte Warenauswahl
 
 ## Herunterladen und installieren
