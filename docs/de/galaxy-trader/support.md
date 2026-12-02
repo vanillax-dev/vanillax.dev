@@ -37,6 +37,7 @@ Für eine neue Funktion: - Beschreiben Sie, was sie tun soll und warum sie nütz
 - Funktioniert mit allen offiziellen X4-DLCs
 - Kompatibel mit den meisten beliebten X4-Mods
 - Erfordert X4: Foundations 9.00 oder höher; SirNukes Mod Support APIs sind optional
+- Empfohlen: kuertee UI Extensions and HUD. Benötigt für die Rechtsklick-Menüs von GT (Diagnose, Trading Academy, Promote, Rename und weitere) und den GalaxyTrader-Flottenbildschirm. Der Handel von GT funktioniert auch ohne.
 - Speicherkompatibel über Mod-Versions-Updates
 
 ## Mitwirken

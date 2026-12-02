@@ -37,6 +37,7 @@ If you'd like to suggest a new feature: - Describe what it should do and why it 
 - Works with all official X4 DLCs
 - Compatible with most popular X4 mods
 - Requires X4: Foundations 9.00 or later; SirNukes Mod Support APIs are optional
+- Recommended: kuertee UI Extensions and HUD. Needed for GT's right-click menus (Diagnose, Trading Academy, Promote, Rename and others) and the GalaxyTrader Fleet screen. GT's trading works without it.
 - Save-compatible across mod version updates
 
 ## Contributing
