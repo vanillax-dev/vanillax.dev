@@ -50,7 +50,7 @@ Mit steigender Erfahrung:
 
 - Starten Sie mit 2 Schiffen in verschiedenen Sektoren für unterschiedliche Heimatmärkte.
 - Lassen Sie die meisten Einstellungen auf Standard. Die Mod funktioniert gut out-of-the-box.
-- Globale Einstellungen (ESC → Erweiterungsoptionen → Galaxy Trader MK3) für Benachrichtigungen, Auto-Reparatur und Schiffsbenennung.
+- Globale Einstellungen (ESC → Erweiterungsoptionen → GalaxyTrader - Globale Einstellungen) für Benachrichtigungen, Auto-Reparatur und Schiffsbenennung.
 - Der Pilot-Rang erscheint im Schiffsnamen bei aktivierter Schiffsbenennung.
 - Neue Piloten brauchen ein paar Minuten für die erste Route.
 

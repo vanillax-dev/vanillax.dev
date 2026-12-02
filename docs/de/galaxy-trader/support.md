@@ -37,7 +37,7 @@ Für eine neue Funktion: - Beschreiben Sie, was sie tun soll und warum sie nütz
 - Funktioniert mit allen offiziellen X4-DLCs
 - Kompatibel mit den meisten beliebten X4-Mods
 - Erfordert X4: Foundations 9.00 oder höher
-- Erforderlich: SirNukes Mod Support APIs. Stellt das Global-Settings-Menü von GT und seine Rechtsklick-Menüs bereit.
+- Erforderlich: SirNukes Mod Support APIs. Stellt das Menü „GalaxyTrader - Globale Einstellungen“ und die Rechtsklick-Menüs von GT bereit.
 - Empfohlen: kuertee UI Extensions and HUD. Benötigt für die Fenster hinter den Rechtsklick-Menüs von GT (Diagnose, Trading Academy, Promote, Rename und weitere), den GalaxyTrader-Flottenbildschirm, den MK3-Fraktionsfilter und den Pilotentausch-Plan. Der Handel von GT funktioniert auch ohne.
 - Speicherkompatibel über Mod-Versions-Updates
 

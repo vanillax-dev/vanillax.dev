@@ -10,7 +10,7 @@ exported: 2026-10-15
 ## Voraussetzungen
 
 - X4: Foundations Version 9.00 oder höher
-- Erforderlich: SirNukes Mod Support APIs. Stellt das Global-Settings-Menü von GT und seine Rechtsklick-Menüs bereit.
+- Erforderlich: SirNukes Mod Support APIs. Stellt das Menü „GalaxyTrader - Globale Einstellungen“ und die Rechtsklick-Menüs von GT bereit.
 - Empfohlen: kuertee UI Extensions and HUD. Benötigt für die Fenster hinter den Rechtsklick-Menüs von GT (Diagnose, Trading Academy, Promote, Rename und weitere), den GalaxyTrader-Flottenbildschirm, den MK3-Fraktionsfilter und den Pilotentausch-Plan. Der Handel von GT funktioniert auch ohne.
 - Optional: Boron-, Split- und Terran-DLCs für erweiterte Warenauswahl
 
@@ -22,11 +22,11 @@ exported: 2026-10-15
 
 ## Installation prüfen
 
-Nach dem Start des Spiels sollten Sie den Mod Galaxy Trader unter Einstellungen => Erweiterungen sehen. Stellen Sie sicher, dass die Erweiterung aktiviert ist. „Galaxy Trader“ sollte als Handelsbefehl verfügbar sein, wenn Sie ein Schiff auswählen. Globale Einstellungen über ESC → Erweiterungsoptionen → Galaxy Trader MK3: Globale Einstellungen
+Nach dem Start des Spiels sollten Sie den Mod Galaxy Trader unter Einstellungen => Erweiterungen sehen. Stellen Sie sicher, dass die Erweiterung aktiviert ist. „Galaxy Trader“ sollte als Handelsbefehl verfügbar sein, wenn Sie ein Schiff auswählen. Globale Einstellungen über ESC → Erweiterungsoptionen → GalaxyTrader - Globale Einstellungen
 
 ## Erste Schritte
 
-1. Globale Einstellungen konfigurieren — ESC drücken, Erweiterungsoptionen öffnen, dann Galaxy Trader MK3: Globale Einstellungen wählen
+1. Globale Einstellungen konfigurieren — ESC drücken, Erweiterungsoptionen öffnen, dann GalaxyTrader - Globale Einstellungen wählen
 2. Ein Handelsschiff auswählen und den Befehl „Galaxy Trader MK3“ zuweisen
 3. Heimatbasis festlegen und das Schiff mit dem Handel beginnen lassen
 

@@ -7,7 +7,7 @@ original_url: "https://crapcode.dev/en/management/global-settings.html"
 exported: 2026-10-15
 ---
 
-The Global Settings menu controls fleet-wide behavior for all your Galaxy Trader ships. Access it from the game menu via **ESC → Extension Options → Galaxy Trader MK3: Global Settings**. Changes apply immediately to every ship in your trading fleet.
+The Global Settings menu controls fleet-wide behavior for all your Galaxy Trader ships. Access it from the game menu via **ESC → Extension Options → GalaxyTrader - Global Settings**. Changes apply immediately to every ship in your trading fleet.
 
 ## XP and Training
 

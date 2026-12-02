@@ -22,11 +22,11 @@ exported: 2026-10-15
 
 ## Verifying Installation
 
-After launching the game, you should see the mod Galaxy Trader in Settings => Extensions. Make sure the extension is enabled. "Galaxy Trader" should be available as a trade order when selecting a ship - Global Settings accessible via ESC → Extension Options → Galaxy Trader MK3: Global Settings
+After launching the game, you should see the mod Galaxy Trader in Settings => Extensions. Make sure the extension is enabled. "Galaxy Trader" should be available as a trade order when selecting a ship - Global Settings accessible via ESC → Extension Options → GalaxyTrader - Global Settings
 
 ## First Steps
 
-1. Configure Global Settings — press ESC, open Extension Options, then select Galaxy Trader MK3: Global Settings
+1. Configure Global Settings — press ESC, open Extension Options, then select GalaxyTrader - Global Settings
 2. Select a trading ship and assign the "Galaxy Trader MK3" order
 3. Set a Home Base and let the ship start trading
 
