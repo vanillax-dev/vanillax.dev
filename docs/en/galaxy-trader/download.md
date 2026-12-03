@@ -6,14 +6,13 @@ original_id: 84
 
 ## Latest release
 
-**[Download the latest Galaxy Trader release on GitHub](https://github.com/vanillax-dev/galaxy-trader/releases/latest)**
+[Download Galaxy Trader (galaxy_trader.zip)](https://github.com/vanillax-dev/galaxy-trader/releases/latest/download/galaxy_trader.zip){ .md-button .md-button--primary }
 
-Each release has the mod as `galaxy_trader-<version>.zip`, a `.sha256` file to check the
-download, and the changelog for that version.
+<small>[Release notes and checksum](https://github.com/vanillax-dev/galaxy-trader/releases/latest)</small>
 
 ## Install
 
-1. Download the zip from the release page.
+1. Download `galaxy_trader.zip` with the button above.
 2. Extract it into the `extensions` folder of your X4 installation, so that you get
    `extensions/galaxy_trader/content.xml`.
 3. Start X4 and check under Settings > Extensions that Galaxy Trader is enabled.
@@ -21,7 +20,7 @@ download, and the changelog for that version.
 See [Installation](getting-started/installation.md) for requirements and dependencies.
 
 To check the download, compare the zip's SHA-256 with the `.sha256` file (on Windows:
-`certutil -hashfile galaxy_trader-<version>.zip SHA256`).
+`certutil -hashfile galaxy_trader.zip SHA256`). The `.sha256` file is on the release page.
 
 ## Older versions
 
