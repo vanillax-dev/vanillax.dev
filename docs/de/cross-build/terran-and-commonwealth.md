@@ -5,13 +5,18 @@ lang: de
 
 # Cross-Build: Terran and Commonwealth
 
-Normale Schiffe, Ausrüstung und Stationsmodule aus beiden Wirtschaften bauen. Commonwealth-Waren
-bekommen ein terranisches Rezept, terranische Waren ein Commonwealth-Rezept: 881 Waren aus dem
-Grundspiel und allen DLCs von Egosoft.
+Baue Commonwealth-Schiffe, -Ausrüstung und -Stationsmodule aus terranischen Materialien und
+terranische aus Commonwealth-Materialien, im Grundspiel und in allen DLCs von Egosoft.
 
-## Was sie macht
+## So nutzt du sie
 
-Die Bau-Methode deiner Schiffswerft, deines Raumdocks oder deines Baulagers ist der Schalter:
+**Installation:** abonniere sie im
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3824234576), oder lade
+ohne Steam das Zip von
+[GitHub Releases](https://github.com/vanillax-dev/cross-build/releases/latest) herunter und
+entpacke es in den Ordner `extensions` von X4. Nutze nur einen der beiden Wege.
+
+**Materialien wählen:** die Bau-Methode deiner Werft ist der Schalter.
 
 - **Terranisch** nutzt terranische Materialien (Computroniksubstrat, Energiezellen,
   Metallmikrogitter, Siliziumkarbid), jetzt auch für Commonwealth-Waren.
@@ -20,35 +25,34 @@ Die Bau-Methode deiner Schiffswerft, deines Raumdocks oder deines Baulagers ist 
 
 Für alles stellst du das unter **Spielerinformation > Globale Befehle > Bevorzugte
 Standard-Bau-Methode** ein, für eine einzelne Station unter **Bevorzugte Bau-Methode** (Haken bei
-*Globale Einstellung nutzen* entfernen).
-
-Schiffe, Stationsmodule und Raketen kosten so viel wie das Vanilla-Rezept. Ausrüstung kostet
-auf dem terranischen Weg mehr, nach Egosofts eigenen Verhältnissen zwischen terranischen und
-Commonwealth-Rezepten. **Boronische Waren brauchen weiterhin Wasser** auf dem terranischen Weg.
-Die terranische Wirtschaft stellt keines her, also liefere es an oder baue ein
-Wasserproduktions-Modul.
-
-Nicht abgedeckt: Waren, die schon beide Rezepte haben, Waren, für die es keine Baupläne gibt,
-einmalige und limitierte Schiffe (Erlkönig, Yacht Astrid), Xenon- und Kha'ak-Schiffe, Waren aus
-anderen Mods und Forschung (siehe [Terran Research](terran-research.md)).
+*Globale Einstellung nutzen* entfernen). Ein terranischer Start steht auf Terranisch, prüfe das
+also vor deinem ersten Bau.
 
 ## Voraussetzungen
 
-- X4: Foundations 9.00 oder neuer
-- Wiege der Menschheit (Cradle of Humanity)
-- Optional: Split Vendetta, Kingdom End, Tides of Avarice, Timelines, Hyperion Pack, Envoy Pack.
-  Ihre Waren sind abgedeckt, wenn du sie besitzt.
+- **Erforderlich:** X4: Foundations 9.00 oder neuer und Wiege der Menschheit (Cradle of
+  Humanity).
+- **Optional:** Split Vendetta, Kingdom End, Tides of Avarice, Timelines, Hyperion Pack, Envoy
+  Pack. Ihre Waren sind abgedeckt, wenn du sie besitzt.
 
-Kann in einen laufenden Spielstand aufgenommen werden. Ersetzt **Terran-Built Commonwealth
-Ships**: nicht beide gleichzeitig nutzen.
+## Gut zu wissen
 
-## Download
+- Schiffe, Stationsmodule und Raketen kosten auf beiden Wegen gleich viel. Ausrüstung kostet auf
+  dem terranischen Weg mehr.
+- **Boronische Waren brauchen weiterhin Wasser** auf dem terranischen Weg. Die terranische
+  Wirtschaft stellt keines her, also liefere es an oder baue ein Wasserproduktions-Modul.
+- Ersetzt **Terran-Built Commonwealth Ships**. Nicht beide gleichzeitig nutzen: entferne die
+  alte Mod.
+- Funktioniert mit oder ohne [Cross-Build: Terran Research](terran-research.md), das die
+  Forschung im Hauptquartier mit terranischen Materialien bezahlt.
+- Kann in einen laufenden Spielstand aufgenommen werden. Zum Entfernen schließe Bauaufträge mit
+  ihren Rezepten vorher ab oder brich sie ab.
+- Nicht abgedeckt: Waren mit bereits beiden Rezepten, Waren ohne Bauplan, einmalige Schiffe
+  (Erlkönig, Astrid), Xenon- und Kha'ak-Schiffe, Waren aus anderen Mods und Forschung.
 
-- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3824234576)
-- [GitHub](https://github.com/vanillax-dev/cross-build): Quellcode und ein Zip für die
-  Installation ohne Steam ([neueste Version](https://github.com/vanillax-dev/cross-build/releases/latest))
+## Teil von Vanilla X
 
-## Zusammen mit Terran Research
+- [Quellcode auf GitHub](https://github.com/vanillax-dev/cross-build)
+- [Vanilla-X-Discord](https://discord.gg/xQAZjBNrJg) für Fragen und Fehlermeldungen
 
-[Cross-Build: Terran Research](terran-research.md) bezahlt die Forschung im Hauptquartier mit
-terranischen Materialien. Die beiden Mods ändern verschiedene Dinge; nutze eine oder beide.
+Teile dieser Mod werden mit KI-Unterstützung entwickelt.

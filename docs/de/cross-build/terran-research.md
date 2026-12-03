@@ -5,37 +5,43 @@ lang: de
 
 # Cross-Build: Terran Research
 
-Forschung im Hauptquartier mit terranischen Materialien bezahlen.
+Bezahle Forschung im Hauptquartier mit terranischen Materialien: Jede Forschung, die
+Commonwealth-Waren kostet, verlangt stattdessen Computroniksubstrat, Metallmikrogitter und
+Siliziumkarbid im gleichen Wert. Energiezellen, Medikamente, Nividium, Forschungszeit und
+Voraussetzungen bleiben unverändert.
 
-## Was sie macht
+## So nutzt du sie
 
-Jede Forschung, die Commonwealth-Waren kostet (33 Einträge), verlangt stattdessen
-Computroniksubstrat, Metallmikrogitter und Siliziumkarbid im gleichen Wert. Energiezellen,
-Medikamente und Nividium bleiben unverändert. Forschungszeit,
-Voraussetzungen und kostenlose Forschung ändern sich nicht.
+**Installation:** abonniere sie im
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565), oder lade
+ohne Steam das Zip von
+[GitHub Releases](https://github.com/vanillax-dev/cross-build-research/releases/latest) herunter
+und entpacke es in den Ordner `extensions` von X4. Nutze nur einen der beiden Wege.
 
-Beispiel: Dockmodul-Hack kostet 23 Computroniksubstrat, 2.500 Energiezellen und 49
-Siliziumkarbid statt 125 Nanotronik, 2.500 Energiezellen und 150 Smart-Chips.
-
-- Gilt für jeden Spielstart, solange die Mod aktiv ist, nicht nur für terranische Starts.
-- Abgeschlossene Forschung bleibt abgeschlossen. Deaktiviere die Mod, um zu den Vanilla-Kosten
-  zurückzukehren.
-- Wandelt auch die Trade-Consortium-Forschung von [Galaxy Trader](../galaxy-trader/index.md)
-  um, wenn Galaxy Trader installiert ist.
+Schalte sie vor dem Laden eines Spielstands im Menü Erweiterungen ein oder aus. Sonst gibt es
+nichts einzustellen.
 
 ## Voraussetzungen
 
-- X4: Foundations 9.00 oder neuer
-- Wiege der Menschheit (Cradle of Humanity)
+- **Erforderlich:** X4: Foundations 9.00 oder neuer und Wiege der Menschheit (Cradle of
+  Humanity).
 
-## Download
+## Gut zu wissen
 
-- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565)
-- [GitHub](https://github.com/vanillax-dev/cross-build-research): Quellcode und ein Zip für die
-  Installation ohne Steam ([neueste Version](https://github.com/vanillax-dev/cross-build-research/releases/latest))
+- Gilt für jeden Spielstart, solange die Mod aktiv ist, nicht nur für terranische Starts.
+- Sicher für laufende Spielstände. Abgeschlossene Forschung bleibt abgeschlossen. Forschung, die
+  auf Waren wartet, verlangt nach einem Neustart die neuen Waren und wieder die Vanilla-Waren,
+  wenn du die Mod ausschaltest.
+- Wandelt auch die Trade-Consortium-Forschung von [Galaxy Trader](../galaxy-trader/index.md) um,
+  wenn Galaxy Trader installiert ist.
+- Funktioniert mit oder ohne
+  [Cross-Build: Terran and Commonwealth](terran-and-commonwealth.md), mit dem du Schiffe,
+  Ausrüstung und Module aus beiden Wirtschaften bauen kannst.
+- Xenon-Spezialausrüstung braucht jetzt eine große Menge Metallmikrogitter (9.370).
 
-## Zusammen mit Terran and Commonwealth
+## Teil von Vanilla X
 
-[Cross-Build: Terran and Commonwealth](terran-and-commonwealth.md) ändert die Rezepte für
-Schiffe, Ausrüstung und Stationsmodule. Diese Mod ändert nur die Forschung. Nutze eine oder
-beide; keine braucht die andere.
+- [Quellcode auf GitHub](https://github.com/vanillax-dev/cross-build-research)
+- [Vanilla-X-Discord](https://discord.gg/xQAZjBNrJg) für Fragen und Fehlermeldungen
+
+Teile dieser Mod werden mit KI-Unterstützung entwickelt.

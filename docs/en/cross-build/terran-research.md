@@ -5,36 +5,38 @@ lang: en
 
 # Cross-Build: Terran Research
 
-Pay for HQ research in Terran materials.
+Pay for HQ research in Terran materials: every research item that costs Commonwealth wares asks
+for computronic substrate, metallic microlattice and silicon carbide instead, at the same value.
+Energy cells, medical supplies, nividium, research time and prerequisites stay as they are.
 
-## What it does
+## How to use it
 
-Every research item that costs Commonwealth wares (33 items) asks for computronic substrate,
-metallic microlattice and silicon carbide instead, at the same value. Energy cells, medical
-supplies and nividium stay as they are. Research time, prerequisites and free research are
-unchanged.
+**Install:** subscribe on the
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565), or without
+Steam download the zip from
+[GitHub Releases](https://github.com/vanillax-dev/cross-build-research/releases/latest) and
+extract it into the X4 `extensions` folder. Use one or the other, not both.
 
-Example: Dock Module Hack costs 23 computronic substrate, 2,500 energy cells and 49 silicon
-carbide instead of 125 claytronics, 2,500 energy cells and 150 smartchips.
-
-- Applies to every start while enabled, not only Terran starts.
-- Research you have finished stays finished. Disable the mod to go back to vanilla costs.
-- Also converts the Trade Consortium research of [Galaxy Trader](../galaxy-trader/index.md) when
-  it is installed.
+Switch it on or off in the Extensions menu before loading a save. Nothing else to set up.
 
 ## Requirements
 
-- X4: Foundations 9.00 or later
-- Cradle of Humanity
+- **Required:** X4: Foundations 9.00 or later and Cradle of Humanity.
 
-## Download
+## Good to know
 
-- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565)
-- [GitHub](https://github.com/vanillax-dev/cross-build-research): source, and a zip for installing
-  without Steam ([latest release](https://github.com/vanillax-dev/cross-build-research/releases/latest))
+- Applies to every start while enabled, not only Terran starts.
+- Safe for existing saves. Finished research stays finished. Research waiting for wares asks for
+  the new wares after a restart, and for the vanilla ones again if you switch the mod off.
+- Also converts the Trade Consortium research of [Galaxy Trader](../galaxy-trader/index.md) when
+  it is installed.
+- Works with or without [Cross-Build: Terran and Commonwealth](terran-and-commonwealth.md),
+  which lets you build ships, equipment and modules from either economy.
+- Xenon Special Equipment now needs a large stack of metallic microlattice (9,370).
 
-## Works with Terran and Commonwealth
+## Part of Vanilla X
 
-[Cross-Build: Terran and Commonwealth](terran-and-commonwealth.md) changes the recipes for ships,
-equipment and station modules. This mod changes research only. Use either one or both; neither
-needs the other.
+- [Source on GitHub](https://github.com/vanillax-dev/cross-build-research)
+- [Vanilla X Discord](https://discord.gg/xQAZjBNrJg) for questions and bug reports
+
+Parts of this mod are developed with AI assistance.
