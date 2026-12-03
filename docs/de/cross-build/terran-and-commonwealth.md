@@ -12,8 +12,8 @@ terranische aus Commonwealth-Materialien, im Grundspiel und in allen DLCs von Eg
 
 **Installation:** abonniere sie im
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3824234576), oder lade
-ohne Steam das Zip von
-[GitHub Releases](https://github.com/vanillax-dev/cross-build/releases/latest) herunter und
+ohne Steam [cross_build.zip](https://github.com/vanillax-dev/cross-build/releases/latest/download/cross_build.zip)
+herunter und
 entpacke es in den Ordner `extensions` von X4. Nutze nur einen der beiden Wege.
 
 **Materialien wählen:** die Bau-Methode deiner Werft ist der Schalter.

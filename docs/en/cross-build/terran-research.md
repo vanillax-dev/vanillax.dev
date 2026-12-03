@@ -13,8 +13,8 @@ Energy cells, medical supplies, nividium, research time and prerequisites stay a
 
 **Install:** subscribe on the
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565), or without
-Steam download the zip from
-[GitHub Releases](https://github.com/vanillax-dev/cross-build-research/releases/latest) and
+Steam download
+[cross_build_research.zip](https://github.com/vanillax-dev/cross-build-research/releases/latest/download/cross_build_research.zip) and
 extract it into the X4 `extensions` folder. Use one or the other, not both.
 
 Switch it on or off in the Extensions menu before loading a save. Nothing else to set up.

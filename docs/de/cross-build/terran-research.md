@@ -14,8 +14,8 @@ Voraussetzungen bleiben unverändert.
 
 **Installation:** abonniere sie im
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827357565), oder lade
-ohne Steam das Zip von
-[GitHub Releases](https://github.com/vanillax-dev/cross-build-research/releases/latest) herunter
+ohne Steam [cross_build_research.zip](https://github.com/vanillax-dev/cross-build-research/releases/latest/download/cross_build_research.zip)
+herunter
 und entpacke es in den Ordner `extensions` von X4. Nutze nur einen der beiden Wege.
 
 Schalte sie vor dem Laden eines Spielstands im Menü Erweiterungen ein oder aus. Sonst gibt es

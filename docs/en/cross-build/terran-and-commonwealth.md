@@ -12,8 +12,8 @@ from Commonwealth materials, in the base game and every Egosoft DLC.
 
 **Install:** subscribe on the
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3824234576), or without
-Steam download the zip from
-[GitHub Releases](https://github.com/vanillax-dev/cross-build/releases/latest) and extract it into
+Steam download
+[cross_build.zip](https://github.com/vanillax-dev/cross-build/releases/latest/download/cross_build.zip) and extract it into
 the X4 `extensions` folder. Use one or the other, not both.
 
 **Choose the materials:** your yard's build method is the switch.
