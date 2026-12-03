@@ -107,6 +107,10 @@ nav:
       - galaxy-trader/download.md
       - For Mod Authors:
           - galaxy-trader/api/xp-api.md
+  - Cross-Build:
+      - cross-build/index.md
+      - cross-build/terran-and-commonwealth.md
+      - cross-build/terran-research.md
   - privacy.md
 
 # Self-hosted Mermaid (MIT, see assets/javascripts/mermaid-LICENSE.txt). Material only fetches
