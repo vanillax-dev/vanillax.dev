@@ -11,7 +11,7 @@ exported: 2026-10-15
 
 ## Globale Konfiguration
 
-Zentrale Anlaufstelle für Ihren gesamten Spielstand: **[Globale Einstellungen](global-settings.md)** — **ESC → Erweiterungsoptionen → Galaxy Trader MK3: Globale Einstellungen**. Dort liegen EP und Training (inkl. **„Verwenden Sie nur Vanilla XP“**), Handelspreisspannen, Flottenkoordination, Bedrohungsvermeidung, Meldungen, Schiffsbenennung, Wartung und viele Performance-Regler. Änderungen greifen sofort; Sie können sie jederzeit während der Partie anpassen.
+Zentrale Anlaufstelle für Ihren gesamten Spielstand: **[Globale Einstellungen](global-settings.md)** — **ESC → Erweiterungsoptionen → GalaxyTrader - Globale Einstellungen**. Dort liegen EP und Training (inkl. **„Verwenden Sie nur Vanilla XP“**), Handelspreisspannen, Flottenkoordination, Bedrohungsvermeidung, Meldungen, Schiffsbenennung, Wartung und viele Performance-Regler. Änderungen greifen sofort; Sie können sie jederzeit während der Partie anpassen.
 
 Kompakte Tabellen zu Standardwerten und Bereichen: **[Vollständige Einstellungsreferenz](../complete-settings-reference.md)** — ausführliche Erklärungen verlinken zu den Themenseiten.
 

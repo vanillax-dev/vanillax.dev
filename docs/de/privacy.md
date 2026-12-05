@@ -42,6 +42,6 @@ mit personenbezogenen Daten umgeht, steht im
 ## Kontakt
 
 Fragen zu dieser Website oder diesen Hinweisen: auf dem
-[Vanilla-X-Discord](https://discord.gg/5qgMtrg7b6).
+[Vanilla-X-Discord](https://discord.gg/xQAZjBNrJg).
 
 *Zuletzt aktualisiert: 2026-12-01*

@@ -6,129 +6,334 @@ translation_id: 87
 exported: 2026-11-24
 ---
 
-Since version 1.0.5, a different mod can give GalaxyTrader XP, levels, and ranks to its own pilots. The ship does not need a GalaxyTrader order.
+Other mods can let their own pilots earn Galaxy Trader XP, levels and ranks without putting
+the ship on a GT order:
 
-## What GalaxyTrader does
+1. Your mod registers a pilot.
+2. It sends XP.
+3. It listens for GT's level-ups.
 
-Your mod registers the pilot. Your mod sends the XP. GalaxyTrader calculates the result.
+GT does the XP maths, the levels and the skill updates. The levels and ranks are the same as
+in [XP Progression](../features/xp-progression-system.md). The API has been in Galaxy Trader
+since version 1.0.5 and lives in `md/gt_api.xml`.
 
-GalaxyTrader applies these rules:
+## Checking the version
 
-- The player XP multiplier
-- The level limit
-- The skill values
-- The level-up notice
-- The commander bonus
+`global.$GT_API_Version` tells you whether the API is there:
 
-GalaxyTrader does not give orders to the ship. GalaxyTrader does not change the ship name. GalaxyTrader does not add the (T:n) tag. Pilot Exchange does not move these pilots. The Trading Academy does not train these pilots.
+| Value | Meaning |
+|---|---|
+| not set | GT is missing or too old |
+| `2` | every signal on this page; GT_API_GetPilotInfo is missing |
+| `3` | everything on this page, including GT_API_GetPilotInfo |
 
-Read `global.$GT_API_Version` before you send a signal. The value must be 2. If the value is not set, GalaxyTrader is not available.
+`global.$GT_API_Version` goes up when features are added; existing signals keep working.
 
-Send each signal to `player.galaxy`. `param` is the signal name. `param2` is a table. `$Source` is the id of your mod. Use the same `$Source` in each call. `$Source` must not be empty.
+GT sets the value when a game starts and when a save loads. Test with
+`@global.$GT_API_Version ge N` before you use a feature.
 
+## How signals work
+
+Every signal goes to `player.galaxy`. `param` is the signal name and `param2` is a table:
+
+```xml
+<signal_objects object="player.galaxy" param="'GT_API_AddPilotXP'" param2="table[...]"/>
 ```
-<signal_objects object="player.galaxy" param="'GT_API_AddPilotXP'" param2="table[$Pilot = $pilot, $Amount = 50, $Source = 'my_addon']"/>
-```
 
-Use this condition to receive a signal:
+Listen for GT's signals like this:
 
-```
+```xml
 <event_object_signalled object="player.galaxy" param="'GT_API_PilotLevelUp'"/>
 ```
 
-The levels and the ranks are the same as in [XP Progression](../features/xp-progression-system.md). If the player sets **Use vanilla XP only** to on, GalaxyTrader refuses new XP and completed training.
+`$Source` is your mod's id, which can be any non-empty string. Use the same one in every call.
+GT reads every payload key with `@` and checks it. A bad request is never an error: GT
+answers it with `GT_API_PilotXPRejected`.
 
-## Signals that you send
+## Signals you send
 
 ### GT_API_RegisterPilot
 
-This signal makes the pilot an add-on pilot. The pilot must belong to the player. The pilot must be the pilot of the ship.
+Makes a pilot an add-on ("external") GT pilot.
 
-If GalaxyTrader already knows the pilot, the pilot keeps the XP and the level. You can register the same `$Source` again to change the training mode.
+| Key | Type | Required | Meaning |
+|---|---|---|---|
+| `$Pilot` | entity | yes | The pilot. It must be player-owned and seated as pilot of `$Ship`. |
+| `$Source` | string | yes | Your mod's id. |
+| `$Ship` | ship | no | The pilot's ship, which must be player-owned. Default: the ship the pilot flies. |
+| `$TrainingMode` | string | no | `'none'` (default) or `'external'`; see [Rules](#rules). |
 
-GalaxyTrader refuses the call if the ship already has a GalaxyTrader order. GalaxyTrader also refuses the call if the ship uses Mimic under a GalaxyTrader commander.
+If GT already knows the pilot (for example it is paused because its ship is no longer on a GT
+order), the pilot keeps its XP and level. The same `$Source` can register a pilot again to
+change its `$TrainingMode`.
 
-| Field | Required | Meaning |
-|---|---|---|
-| $Pilot | Yes | The pilot. |
-| $Source | Yes | The id of your mod. |
-| $Ship | No | The ship of the pilot. If you omit this field, GalaxyTrader uses the ship that the pilot flies. |
-| $TrainingMode | No | `none` or `external`. If you omit this field, the mode is `none`. |
+GT rejects the registration with `already_native` when it already runs the ship; see
+[When GT runs a ship](#when-gt-runs-a-ship).
 
 ### GT_API_UnregisterPilot
 
-This signal gives the pilot back to GalaxyTrader. The XP and the level stay the same. `$Source` must be the mod that registered the pilot. `$Pilot` is required.
+Gives the pilot back to GT. Its XP and level stay.
+
+| Key | Type | Required | Meaning |
+|---|---|---|---|
+| `$Pilot` | entity | yes | The pilot. |
+| `$Source` | string | yes | Must be the mod that registered it. |
 
 ### GT_API_AddPilotXP
 
-This signal gives XP to a pilot that GalaxyTrader knows. The pilot can be an add-on pilot or a GalaxyTrader pilot. Register the pilot before you send XP. GalaxyTrader refuses an unknown pilot.
+Awards XP.
 
-`$Amount` must be from 1 to 1000000. This value is the amount before the player XP multiplier. `$Pilot` and `$Source` are required. `$Ship` is optional. If you omit `$Ship`, GalaxyTrader uses the ship in the pilot record.
+| Key | Type | Required | Meaning |
+|---|---|---|---|
+| `$Pilot` | entity | yes | Any pilot GT knows: yours or a native GT pilot. |
+| `$Amount` | number | yes | From 1 to 1000000, before the player's XP multiplier. Converted to an integer, so fractions are dropped. |
+| `$Source` | string | yes | Your mod's id. |
+| `$Ship` | ship | no | Default: the pilot's ship as GT recorded it. |
+
+GT applies the player's XP multiplier (50-200%) and always awards at least 1 XP. After that,
+GT's normal XP rules apply: vanilla-only mode, the level cap, the training gate and the
+commander bonus.
 
 ### GT_API_CompleteTraining
 
-Send this signal when your mod completes the training that GalaxyTrader requested. The pilot must be your pilot. The training mode must be `external`. The pilot must be blocked at `$Level`.
+Tells GT that your mod finished the training GT asked for.
 
-`$Level` must be the `$RequiredLevel` from `GT_API_TrainingNeeded`. The permitted range is 2 to 15. GalaxyTrader then increases the level. GalaxyTrader also returns the XP that it held during the block.
+| Key | Type | Required | Meaning |
+|---|---|---|---|
+| `$Pilot` | entity | yes | Your pilot, in TrainingMode `'external'`. |
+| `$Source` | string | yes | Must be the mod that registered it. |
+| `$Level` | number | yes | The level GT blocked at: the `$RequiredLevel` from `GT_API_TrainingNeeded`. From 2 to 15. |
+| `$Ship` | ship | no | Default: the pilot's ship as GT recorded it. |
 
-`$Pilot`, `$Source`, and `$Level` are required. `$Ship` is optional.
+GT raises the level and gives back the XP it held during the block, as after its own
+training.
 
-## Signals that GalaxyTrader sends
+## Signals GT sends
 
 ### GT_API_PilotXPGained
 
-GalaxyTrader sends this signal for each GalaxyTrader pilot and each add-on pilot when the XP value changes. GalaxyTrader does not send this signal when the award is blocked. GalaxyTrader does not send this signal when the pilot is already at the level limit.
+GT sends this after every XP award that actually changed XP, for every GT pilot, native and
+add-on. It sends nothing for blocked or capped awards.
 
-| Field | Meaning |
-|---|---|
-| $Pilot | The pilot. |
-| $Ship | The ship that earned the XP. |
-| $Amount | The XP that GalaxyTrader added, after the multiplier and the level limit. |
-| $TotalXP | The XP of the pilot after the award. |
-| $Level | The GalaxyTrader level of the pilot after the award. |
-| $Activity | `trade`, `mining`, `ware_exchange`, `commander_bonus`, or `api`. |
-| $Source | The id of your mod when `$Activity` is `api`. Otherwise the value is `gt`. |
-| $External | True when the pilot is an add-on pilot. |
+| Key | Type | Meaning |
+|---|---|---|
+| `$Pilot` | entity | The pilot. |
+| `$Ship` | ship | The ship that earned it. |
+| `$Amount` | number | XP actually added, after the multiplier and the level cap. |
+| `$TotalXP` | number | The pilot's XP now. |
+| `$Level` | number | The pilot's GT level now. |
+| `$Activity` | string | `'trade'`, `'mining'`, `'ware_exchange'`, `'commander_bonus'` or `'api'`. |
+| `$Source` | string | The `$Source` of an `'api'` award, otherwise `'gt'`. |
+| `$External` | bool | `true` for add-on pilots. |
 
 ### GT_API_PilotLevelUp
 
-GalaxyTrader sends this signal when the GalaxyTrader level increases. The cause can be XP or completed training.
+GT sends this when a pilot's GT level goes up, from XP or from finished training.
 
-The fields are `$Pilot`, `$Ship`, `$OldLevel`, `$NewLevel`, `$External`, and `$Source`. `$Source` is the id of your mod, or `gt`.
+| Key | Type | Meaning |
+|---|---|---|
+| `$Pilot` | entity | The pilot. |
+| `$Ship` | ship | The pilot's ship. |
+| `$OldLevel` | number | The level before. |
+| `$NewLevel` | number | The level now. |
+| `$External` | bool | `true` for add-on pilots. |
+| `$Source` | string | The owning mod's id for add-on pilots, otherwise `'gt'`. |
 
 ### GT_API_TrainingNeeded
 
-GalaxyTrader sends this signal when your pilot in mode `external` reaches a training level. GalaxyTrader does not send the ship to a training station. GalaxyTrader does not show a training notice.
+GT sends this when your pilot, in TrainingMode `'external'`, reaches a training level.
 
-The fields are `$Pilot`, `$Ship`, `$RequiredLevel`, `$CurrentLevel`, `$BlockedXP`, `$TotalXP`, and `$Source`. `$CurrentLevel` is the level that the pilot keeps until you complete the training. `$BlockedXP` is the XP that GalaxyTrader holds. GalaxyTrader returns that XP when you complete the training.
+| Key | Type | Meaning |
+|---|---|---|
+| `$Pilot` | entity | The pilot. |
+| `$Ship` | ship | The pilot's ship. |
+| `$RequiredLevel` | number | The level that needs training. Send it back in `GT_API_CompleteTraining`. |
+| `$CurrentLevel` | number | The level the pilot stays at until then. |
+| `$BlockedXP` | number | XP held back since the block, given back on completion. |
+| `$TotalXP` | number | The pilot's XP now. |
+| `$Source` | string | Your mod's id. |
 
 ### GT_API_PilotReleased
 
-GalaxyTrader sends this signal when the player gives the ship a GalaxyTrader order. This includes Mimic under a GalaxyTrader commander. GalaxyTrader then controls the pilot and keeps the XP.
+GT sends this when it takes a pilot over; see [Handover](#handover).
 
-`$Reason` is `gt_order`. `$Source` is the mod that registered the pilot. The other fields are `$Pilot` and `$Ship`.
+| Key | Type | Meaning |
+|---|---|---|
+| `$Pilot` | entity | The pilot. |
+| `$Ship` | ship | The ship. |
+| `$Source` | string | The mod that had registered it. |
+| `$Reason` | string | `'gt_order'`. |
 
 ### GT_API_PilotXPRejected
 
-GalaxyTrader sends this signal when it refuses one of your signals. `$Request` is the name of that signal. `$Pilot` is null when the table has no pilot. `$Reason` is one of these values:
+GT sends this when it refuses one of your signals.
 
-| Reason | Meaning |
+| Key | Type | Meaning |
+|---|---|---|
+| `$Pilot` | entity | The pilot; `null` when the payload had none. |
+| `$Source` | string | The `$Source` you sent. |
+| `$Reason` | string | See [Reject reasons](#reject-reasons). |
+| `$Request` | string | The signal that was refused, for example `'GT_API_AddPilotXP'`. |
+
+## Reading a pilot: GT_API_GetPilotInfo (API version 3)
+
+GT_API_GetPilotInfo returns a pilot's current GT level, XP and training state. It is not a
+signal: call it as a library with `run_actions` and `result=`, and you get the answer back
+straight away.
+
+It works for every pilot, native and add-on, including XP earned before your mod was
+installed. It only reads; it changes nothing.
+
+```xml
+<do_if value="@global.$GT_API_Version ge 3">
+  <run_actions ref="md.GT_API.GT_API_GetPilotInfo" result="$info">
+    <param name="pilot" value="$pilot"/>
+  </run_actions>
+  <do_if value="$info.$Registered">
+    <!-- $info.$Level, $info.$TotalXP, ... -->
+  </do_if>
+</do_if>
+```
+
+The only parameter is `pilot`. The returned table has these keys:
+
+| Key | Type | Meaning when `$Registered` is true | Value when `$Registered` is false |
+|---|---|---|---|
+| `$Registered` | bool | `true`: GT has a record for the pilot. | `false` |
+| `$Pilot` | entity | The pilot. | `null` |
+| `$External` | bool | `true` for add-on pilots. | `false` |
+| `$Source` | string | The owning mod's id for add-on pilots, otherwise `'gt'`. | `null` |
+| `$Level` | number | The pilot's GT level (1-15). | `null` |
+| `$TotalXP` | number | The pilot's XP now. | `null` |
+| `$NextLevelXP` | number | Total XP at which the next level starts; `null` at level 15. | `null` |
+| `$XPToNextLevel` | number | XP still missing for the next level. It is `0` when only training is missing and `null` at level 15. | `null` |
+| `$XPBlocked` | bool | `true` while a training level holds the pilot back. | `false` |
+| `$BlockedLevel` | number | The level that needs training, or `0` when the pilot is not blocked. | `0` |
+| `$BlockedXP` | number | XP held back since the block, given back when training completes. | `0` |
+| `$TrainingMode` | string | `'gt'` for native GT pilots (GT runs the training), otherwise the add-on pilot's mode: `'none'` or `'external'`. | `null` |
+
+**`$Registered = false`:** a pilot GT doesn't know gives `$Registered = false`. So does any
+bad value: `null`, something that is not a component, or an object that no longer exists. It
+never raises an error. Check `$Registered` before you read any other key.
+
+A pilot in TrainingMode `'none'` is never blocked: `$XPBlocked` is `false` and
+`$BlockedLevel` is `0`.
+
+## Reject reasons
+
+| Reason | When |
 |---|---|
-| bad_payload | param2 is not a table, or a required field is missing or not valid. This includes a missing ship, a pilot who is not the pilot of the ship, a ship that the player does not own, an unknown training mode, an `$Amount` outside 1 to 1000000, or a `$Level` outside 2 to 15. |
-| not_player_owned | The pilot does not belong to the player. |
-| already_native | RegisterPilot only. The ship already has a GalaxyTrader order. |
-| not_external_owner | A different mod owns the pilot. Or UnregisterPilot or CompleteTraining did not come from the mod that registered the pilot. |
-| not_registered | The pilot has no GalaxyTrader record. |
-| not_blocked | CompleteTraining only. The training mode is not `external`, or the pilot is not blocked at that level. |
-| vanilla_xp_only | The player uses vanilla XP only. This reason applies to AddPilotXP and CompleteTraining. |
+| `bad_payload` | Any of these: `param2` is not a table; `$Pilot` or `$Source` is missing or invalid; there is no usable ship; the pilot is not the pilot of `$Ship`; `$Ship` is not player-owned; `$TrainingMode` is unknown; `$Amount` is outside 1-1000000; `$Level` is outside 2-15. |
+| `not_player_owned` | The pilot does not belong to the player. |
+| `already_native` | RegisterPilot: GT already runs the ship; see [When GT runs a ship](#when-gt-runs-a-ship). |
+| `not_external_owner` | RegisterPilot: another mod owns the pilot. UnregisterPilot and CompleteTraining: the pilot was not registered by your `$Source`. |
+| `not_registered` | The pilot has no GT record. |
+| `not_blocked` | CompleteTraining: the pilot is not in TrainingMode `'external'`, or is not blocked at `$Level`. |
+| `vanilla_xp_only` | AddPilotXP and CompleteTraining: the player has set GT to vanilla XP only. |
 
-## Training modes
+When GT's debug logging is on, every rejection is also written to the debug log with the
+prefix `[GT-API]`.
 
-`none` is the default. The pilot can increase in level. The pilot does not need training.
+## Rules
 
-`external` stops the pilot at the same training levels as a GalaxyTrader pilot. GalaxyTrader does not do the training. You receive `GT_API_TrainingNeeded`. You answer with `GT_API_CompleteTraining`.
+- **XP and levels:** add-on pilots earn XP and levels like GT pilots:
+    - their management and piloting skills follow the level;
+    - GT's level-up notifications show;
+    - the player's XP multiplier applies to AddPilotXP;
+    - the commander bonus works both ways.
+- **What GT leaves alone:** GT never gives an add-on pilot's ship orders, never renames the
+  ship and never adds the `(T:n)` tag to the pilot. Pilot exchange and the Trading Academy
+  leave add-on pilots alone.
+- **TrainingMode `'none'`:** the pilot levels freely and needs no training.
+- **TrainingMode `'external'`:** GT blocks the pilot at its training levels, as it does its
+  own pilots, but does not send it to a training station and shows no training notice.
+  Instead, you get `GT_API_TrainingNeeded` and answer with `GT_API_CompleteTraining`.
+- **Register first:** register a pilot before you award it XP. GT rejects an award for a pilot
+  it doesn't know.
 
-## Limits
+### When GT runs a ship
 
-- When training is complete, GalaxyTrader returns the held XP. That return does not send `GT_API_PilotXPGained`. The next XP award or the level-up signal shows the new total.
-- A level change from a cheat, a settings resync, or the Trading Academy does not send `GT_API_PilotLevelUp`.
+GT treats a ship as its own when any of these is true:
+
+- **Direct order:** the ship's default order is a GT order.
+- **Mimic under a GT commander:** the ship's default order is *Mimic Commander's Behaviour*
+  (internal order id `Assist`), and a GT-ordered commander is found up the chain. GT checks
+  the ship's commander first. If that commander is itself on Mimic, GT moves up to the next
+  commander, and so on, up to six levels.
+- **Pilot exchange:** a GT pilot exchange is in progress for the ship.
+
+### Handover
+
+GT takes an add-on pilot over when it registers the pilot as one of its own and its ship
+meets one of the conditions in [When GT runs a ship](#when-gt-runs-a-ship). In practice, the
+player has put the ship on a GT order or under a GT commander with Mimic. GT keeps the
+pilot's XP and level, removes your mod's ownership and sends `GT_API_PilotReleased` with
+`$Reason = 'gt_order'`.
+
+## Example
+
+This add-on registers a pilot, awards it XP later and reacts to its level-ups and to
+rejections.
+
+- **To register a pilot:**
+  `<signal_cue_instantly cue="md.MyAddon_GT.MyAddon_Register" param="$pilot"/>`.
+- **To award XP:** once the pilot has done something worth XP,
+  `<signal_cue_instantly cue="md.MyAddon_GT.MyAddon_Award" param="$pilot"/>`.
+
+```xml
+<mdscript name="MyAddon_GT" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="md.xsd">
+  <cues>
+    <cue name="MyAddon_Register" instantiate="true">
+      <conditions>
+        <event_cue_signalled/>
+      </conditions>
+      <actions>
+        <do_if value="@global.$GT_API_Version ge 2">
+          <signal_objects object="player.galaxy" param="'GT_API_RegisterPilot'"
+            param2="table[$Pilot = event.param, $Source = 'my_addon', $TrainingMode = 'none']"/>
+        </do_if>
+      </actions>
+    </cue>
+
+    <cue name="MyAddon_Award" instantiate="true">
+      <conditions>
+        <event_cue_signalled/>
+      </conditions>
+      <actions>
+        <do_if value="@global.$GT_API_Version ge 2">
+          <signal_objects object="player.galaxy" param="'GT_API_AddPilotXP'"
+            param2="table[$Pilot = event.param, $Amount = 50, $Source = 'my_addon']"/>
+        </do_if>
+      </actions>
+    </cue>
+
+    <cue name="MyAddon_OnLevelUp" instantiate="true">
+      <conditions>
+        <event_object_signalled object="player.galaxy" param="'GT_API_PilotLevelUp'"/>
+        <check_value value="@event.param2.$Source == 'my_addon'"/>
+      </conditions>
+      <actions>
+        <set_value name="$p" exact="event.param2"/>
+        <show_notification text="@$p.$Pilot.name + ' reached GT level ' + $p.$NewLevel"/>
+      </actions>
+    </cue>
+
+    <cue name="MyAddon_OnRejected" instantiate="true">
+      <conditions>
+        <event_object_signalled object="player.galaxy" param="'GT_API_PilotXPRejected'"/>
+        <check_value value="@event.param2.$Source == 'my_addon'"/>
+      </conditions>
+      <actions>
+        <debug_text text="'[my_addon] GT rejected ' + event.param2.$Request + ': ' + event.param2.$Reason" chance="100"/>
+      </actions>
+    </cue>
+  </cues>
+</mdscript>
+```
+
+## Known gaps
+
+- **Returned training XP:** when training completes, GT gives back the held XP without
+  sending `GT_API_PilotXPGained`. The next XPGained or LevelUp shows the new total.
+- **Level changes without LevelUp:** cheats, the settings resync and the Trading Academy
+  change levels without sending `GT_API_PilotLevelUp`.

@@ -9,32 +9,24 @@ exported: 2026-10-15
 
 ## Requirements
 
-- X4: Foundations version 6.0 or later (7.0+ recommended)
-- SirNukes Mod Support APIs (installed as a dependency)
+- X4: Foundations version 9.00 or later
+- Required: SirNukes Mod Support APIs. Provides GT's Global Settings menu and its right-click menus.
+- Recommended: kuertee UI Extensions and HUD. Needed for the windows behind GT's right-click menus (Diagnose, Trading Academy, Promote, Rename and others), the GalaxyTrader Fleet screen, the MK3 faction filter and the pilot exchange plan. GT's trading works without it.
 - Optional: Boron, Split, and Terran DLCs for expanded ware selection
 
-## Method 1: Mod Manager (Recommended)
+## Download and Install
 
-1. Open your mod manager (Vortex, or similar)
-2. Search for "Galaxy Trader"
-3. Install — dependencies must also be installed
-4. Enable the mod in your load order
-5. Launch X4
-
-## Method 2: Manual Installation
-
-1. Download Galaxy Trader from the official source [Nexusmods](https://www.nexusmods.com/x4foundations/mods/1857)
-2. Extract the archive to your X4 extensions folder (typically in your X4 install directory under extensions)
-3. Download and install dependencies if not already present
-4. Launch X4
+1. Download the latest release from the [Download](../download.md) page (GitHub Releases)
+2. Extract the zip into your X4 extensions folder (in your X4 install directory), so that you get `extensions/galaxy_trader/content.xml`
+3. Launch X4
 
 ## Verifying Installation
 
-After launching the game, you should see the mod Galaxy Trader in Settings => Extensions. Make sure the extension is enabled. "Galaxy Trader" should be available as a trade order when selecting a ship - Global Settings accessible via ESC → Extension Options → Galaxy Trader MK3: Global Settings
+After launching the game, you should see the mod Galaxy Trader in Settings => Extensions. Make sure the extension is enabled. "Galaxy Trader" should be available as a trade order when selecting a ship - Global Settings accessible via ESC → Extension Options → GalaxyTrader - Global Settings
 
 ## First Steps
 
-1. Configure Global Settings — press ESC, open Extension Options, then select Galaxy Trader MK3: Global Settings
+1. Configure Global Settings — press ESC, open Extension Options, then select GalaxyTrader - Global Settings
 2. Select a trading ship and assign the "Galaxy Trader MK3" order
 3. Set a Home Base and let the ship start trading
 
@@ -42,7 +34,7 @@ See the [Quick Start Guide](quick-start-guide.md) for a detailed walkthrough.
 
 ## Troubleshooting Installation
 
-**Order not appearing in menu:** - Verify dependencies are installed and enabled - Make sure X4 is fully updated - Restart the game completely (not just reload a save)
+**Order not appearing in menu:** - Verify the extension is enabled - Make sure X4 is fully updated - Restart the game completely (not just reload a save)
 
 ## Next Steps
 

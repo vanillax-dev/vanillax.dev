@@ -7,7 +7,7 @@ original_url: "https://crapcode.dev/de/verwaltung/global-settings.html"
 exported: 2026-10-15
 ---
 
-Das Menü Globale Einstellungen steuert das flottenweite Verhalten für alle Ihre Galaxy Trader-Schiffe. Erreichbar über das Spielmenü unter **ESC → Erweiterungsoptionen → Galaxy Trader MK3: Globale Einstellungen**. Änderungen gelten sofort für jedes Schiff in Ihrer Handelsflotte.
+Das Menü Globale Einstellungen steuert das flottenweite Verhalten für alle Ihre Galaxy Trader-Schiffe. Erreichbar über das Spielmenü unter **ESC → Erweiterungsoptionen → GalaxyTrader - Globale Einstellungen**. Änderungen gelten sofort für jedes Schiff in Ihrer Handelsflotte.
 
 ## EP und Training
 

@@ -28,15 +28,17 @@ If you'd like to suggest a new feature: - Describe what it should do and why it 
 
 ## Community
 
-- **[Discord](https://discord.gg/5qgMtrg7b6)** — Community chat and support (Critical_Orbits Rabbithole)
-- **Nexus Mods** — Official mod page, downloads, discussions and support
+- **[Discord](https://discord.gg/xQAZjBNrJg)** — Community chat and support (Vanilla X Discord)
+- **[GitHub Releases](https://github.com/vanillax-dev/galaxy-trader/releases)** — Downloads and changelogs (see [Download](download.md))
 - **Egosoft Forums** — X4 modding community
 
 ## Compatibility
 
 - Works with all official X4 DLCs
 - Compatible with most popular X4 mods
-- Requires SirNukes Mod Support APIs
+- Requires X4: Foundations 9.00 or later
+- Required: SirNukes Mod Support APIs. Provides GT's Global Settings menu and its right-click menus.
+- Recommended: kuertee UI Extensions and HUD. Needed for the windows behind GT's right-click menus (Diagnose, Trading Academy, Promote, Rename and others), the GalaxyTrader Fleet screen, the MK3 faction filter and the pilot exchange plan. GT's trading works without it.
 - Save-compatible across mod version updates
 
 ## Contributing

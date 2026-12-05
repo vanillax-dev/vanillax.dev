@@ -34,7 +34,7 @@ Wenn Sie neu bei Galaxy Trader sind, starten Sie hier:
 
 ## Funktions-Guides
 
-{module title="Features-Module"}
+Alle Funktionen mit Links zu ihren Anleitungen stehen unter [Funktionen](features/index.md).
 
 ## Verwaltung & Konfiguration
 

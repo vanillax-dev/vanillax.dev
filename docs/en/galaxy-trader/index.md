@@ -34,7 +34,7 @@ If you're new to Galaxy Trader, start here:
 
 ## Feature Guides
 
-{module title="Features-Module"}
+Every feature, with a link to its guide, is listed under [Features](features/index.md).
 
 ## Management & Configuration
 

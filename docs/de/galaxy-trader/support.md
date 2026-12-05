@@ -28,15 +28,17 @@ Für eine neue Funktion: - Beschreiben Sie, was sie tun soll und warum sie nütz
 
 ## Community
 
-- **[Discord](https://discord.gg/5qgMtrg7b6)** — Community-Chat und Unterstützung (Critical_Orbits Rabbithole)
-- **Nexus Mods** — Offizielle Mod-Seite, Downloads, Diskussionen und Support
+- **[Discord](https://discord.gg/xQAZjBNrJg)** — Community-Chat und Unterstützung (Vanilla-X-Discord)
+- **[GitHub-Releases](https://github.com/vanillax-dev/galaxy-trader/releases)** — Downloads und Änderungsprotokolle (siehe [Download](download.md))
 - **Egosoft Foren** — X4-Modding-Community
 
 ## Kompatibilität
 
 - Funktioniert mit allen offiziellen X4-DLCs
 - Kompatibel mit den meisten beliebten X4-Mods
-- Erfordert SirNukes Mod Support APIs
+- Erfordert X4: Foundations 9.00 oder höher
+- Erforderlich: SirNukes Mod Support APIs. Stellt das Menü „GalaxyTrader - Globale Einstellungen“ und die Rechtsklick-Menüs von GT bereit.
+- Empfohlen: kuertee UI Extensions and HUD. Benötigt für die Fenster hinter den Rechtsklick-Menüs von GT (Diagnose, Trading Academy, Promote, Rename und weitere), den GalaxyTrader-Flottenbildschirm, den MK3-Fraktionsfilter und den Pilotentausch-Plan. Der Handel von GT funktioniert auch ohne.
 - Speicherkompatibel über Mod-Versions-Updates
 
 ## Mitwirken

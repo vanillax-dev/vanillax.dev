@@ -58,7 +58,7 @@ As the pilot gains experience:
 
 - Start with 2–3 ships in different sectors. This gives them different home markets and reduces competition between your own traders.
 - Leave most settings at their defaults. The mod is designed to work well out of the box.
-- Open the Global Settings menu (ESC → Extension Options → Galaxy Trader MK3: Global Settings) to configure fleet-wide options like notifications, auto-repair thresholds, and ship naming.
+- Open the Global Settings menu (ESC → Extension Options → GalaxyTrader - Global Settings) to configure fleet-wide options like notifications, auto-repair thresholds, and ship naming.
 - The pilot's rank appears in the ship name if you enable Ship Naming in Global Settings. It's a great way to see progress at a glance.
 - If a ship seems idle, give it time. New pilots need a few minutes to find their first route, and busy sectors can take longer to evaluate.
 

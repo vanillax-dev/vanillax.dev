@@ -11,7 +11,7 @@ exported: 2026-10-15
 
 ## Global configuration
 
-The main place to change Galaxy Trader for your whole save is **[Global Settings](global-settings.md)** — open it from **ESC → Extension Options → Galaxy Trader MK3: Global Settings**. XP and training (including **Use vanilla XP only**), trading price bands, fleet coordination, threat avoidance, notifications, ship naming, maintenance, and many performance knobs live there. Changes apply as soon as you set them; you can adjust them any time during a session.
+The main place to change Galaxy Trader for your whole save is **[Global Settings](global-settings.md)** — open it from **ESC → Extension Options → GalaxyTrader - Global Settings**. XP and training (including **Use vanilla XP only**), trading price bands, fleet coordination, threat avoidance, notifications, ship naming, maintenance, and many performance knobs live there. Changes apply as soon as you set them; you can adjust them any time during a session.
 
 For a compact table of defaults and ranges across global and ship options, use the **[Complete Settings Reference](../complete-settings-reference.md)** (details remain in the linked topic pages).
 
