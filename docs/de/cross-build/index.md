@@ -25,7 +25,7 @@ die Waren der jeweils anderen bezahlen können. Jede funktioniert für sich; nut
 - **Erforderlich:** X4: Foundations 9.00 oder neuer und Wiege der Menschheit (Cradle of
   Humanity), für beide Mods.
 
-## Gut zu wissen
+## Hinweise
 
 - Die beiden Mods ändern verschiedene Dinge: Terran and Commonwealth ändert die Rezepte für
   Schiffe, Ausrüstung und Stationsmodule, Terran Research die Kosten der Forschung im

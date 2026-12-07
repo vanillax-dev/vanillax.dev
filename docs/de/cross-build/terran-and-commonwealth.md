@@ -35,7 +35,7 @@ also vor deinem ersten Bau.
 - **Optional:** Split Vendetta, Kingdom End, Tides of Avarice, Timelines, Hyperion Pack, Envoy
   Pack. Ihre Waren sind abgedeckt, wenn du sie besitzt.
 
-## Gut zu wissen
+## Hinweise
 
 - Schiffe, Stationsmodule und Raketen kosten auf beiden Wegen gleich viel. Ausrüstung kostet auf
   dem terranischen Weg mehr.

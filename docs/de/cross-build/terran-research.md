@@ -26,7 +26,7 @@ nichts einzustellen.
 - **Erforderlich:** X4: Foundations 9.00 oder neuer und Wiege der Menschheit (Cradle of
   Humanity).
 
-## Gut zu wissen
+## Hinweise
 
 - Gilt für jeden Spielstart, solange die Mod aktiv ist, nicht nur für terranische Starts.
 - Sicher für laufende Spielstände. Abgeschlossene Forschung bleibt abgeschlossen. Forschung, die
