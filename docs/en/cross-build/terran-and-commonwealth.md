@@ -33,7 +33,7 @@ setting*. A Terran start defaults to Terran, so check it before your first build
 - **Optional:** Split Vendetta, Kingdom End, Tides of Avarice, Timelines, Hyperion Pack, Envoy
   Pack. Their items are covered if you own them.
 
-## Good to know
+## Notes
 
 - Ships, station modules and missiles cost the same value either way. Equipment costs more on
   the Terran route.

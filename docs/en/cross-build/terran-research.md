@@ -23,7 +23,7 @@ Switch it on or off in the Extensions menu before loading a save. Nothing else t
 
 - **Required:** X4: Foundations 9.00 or later and Cradle of Humanity.
 
-## Good to know
+## Notes
 
 - Applies to every start while enabled, not only Terran starts.
 - Safe for existing saves. Finished research stays finished. Research waiting for wares asks for

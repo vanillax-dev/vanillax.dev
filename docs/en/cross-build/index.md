@@ -24,7 +24,7 @@ other's items. Each works on its own; use one or both.
 
 - **Required:** X4: Foundations 9.00 or later and Cradle of Humanity (both mods).
 
-## Good to know
+## Notes
 
 - The two mods change different things: Terran and Commonwealth changes the recipes for ships,
   equipment and station modules, Terran Research changes the cost of HQ research. Neither needs
